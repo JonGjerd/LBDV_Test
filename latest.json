@@ -1,3 +1,10 @@
 {
-    "version": "0.1.1"
+    "version": "0.1.2",
+    "notes": "Programmet er oppdatert.",
+    "platforms": {
+        "windows-x86_64": {
+            "url": "https://github.com/JonGjerd/LBDV_Test/releases/download/v0.1.2/lbdvoss_0.1.2_x64-setup.exe",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVBFSXJpcFFZdWxNNnlGNGxFQitlWTdRYktJc21nWUNNT21GaGl1aFl4U052am9RUVBjQ01SMFg5OGdqbE80MU5nSVZhVVg1N0R6TjhYS3RsbmVpTXRMTlQ0L0pVeGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEwOTUwCWZpbGU6bGJkdm9zc18wLjEuMl94NjQtc2V0dXAuZXhlCk9STEtPR1NqejF5SzRKUzAvaVNMTkRWanV4cjYvYzA0UjMwYnlvR244UGJ3c1Rxa0pSYmRwRU0wNW1VMWl1QnJVWGZsV2lQVGJiZjIrejA2Nzh4MUJ3PT0K"
+        }
+    }
 }
